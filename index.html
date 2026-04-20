@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Twinz Towing and Recovery Services — fast, reliable towing and roadside assistance available 24/7." />
+  <title>Twinz Towing &amp; Recovery Services</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Twinz Towing<span>&amp; Recovery</span></a>
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+15550001234" class="btn btn-sm">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Fast &amp; Reliable Towing<br />Available <span>24 / 7</span></h1>
+      <p>Serving the greater metro area with prompt, professional towing and roadside assistance. We'll be there when you need us most.</p>
+      <div class="hero-actions">
+        <a href="tel:+15550001234" class="btn btn-primary">📞 (555) 000-1234</a>
+        <a href="#services" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <h2 class="section-title">What We Do</h2>
+      <div class="cards">
+
+        <div class="card">
+          <div class="card-icon">🚗</div>
+          <h3>Light-Duty Towing</h3>
+          <p>Cars, SUVs, and small trucks towed safely to your preferred destination.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🚛</div>
+          <h3>Heavy-Duty Towing</h3>
+          <p>Semis, RVs, and large commercial vehicles — we have the equipment.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🔧</div>
+          <h3>Roadside Assistance</h3>
+          <p>Jump-starts, tire changes, fuel delivery, and lockout service.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🏎️</div>
+          <h3>Accident Recovery</h3>
+          <p>Fast, damage-free vehicle recovery from accident scenes.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🅿️</div>
+          <h3>Private Property Towing</h3>
+          <p>Unauthorized vehicle removal for businesses and property owners.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Motorcycle Towing</h3>
+          <p>Specialized equipment ensures your bike arrives without a scratch.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section section-alt" id="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <h2 class="section-title">About Twinz</h2>
+        <p>Founded by the Twinz brothers, our company has been proudly serving drivers for over a decade. We believe every customer deserves a fast response, honest pricing, and respectful service — no matter when they call.</p>
+        <ul class="checklist">
+          <li>Licensed &amp; fully insured</li>
+          <li>Average 30-minute response time</li>
+          <li>Upfront, transparent pricing</li>
+          <li>Locally owned and operated</li>
+        </ul>
+      </div>
+      <div class="about-stats">
+        <div class="stat"><span>10+</span>Years in business</div>
+        <div class="stat"><span>5k+</span>Vehicles towed</div>
+        <div class="stat"><span>24/7</span>Always available</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Need a tow or have a question? Reach out — we respond fast.</p>
+        <ul class="contact-list">
+          <li>📞 <a href="tel:+15550001234">(555) 000-1234</a></li>
+          <li>✉️ <a href="mailto:info@twinztowing.com">info@twinztowing.com</a></li>
+          <li>📍 123 Main Street, Anytown, USA</li>
+          <li>🕐 Available 24 hours, 7 days a week</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required />
+
+        <label for="message">How can we help?</label>
+        <textarea id="message" name="message" rows="4" placeholder="Describe your situation…" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-note" id="form-note" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Twinz Towing &amp; Recovery Services. All rights reserved.</p>
+      <p><a href="tel:+15550001234">(555) 000-1234</a> &mdash; <a href="mailto:info@twinztowing.com">info@twinztowing.com</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
